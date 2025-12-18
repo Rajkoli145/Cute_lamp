@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cute Lamp – Pull Cord Login (Slow Flood)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Water Flood Overlay -->
+  <div class="flood" id="flood" aria-hidden="true">
+    <div class="wave"></div>
+    <div class="wave wave2"></div>
+  </div>
+
+  <main class="wrap">
+    <!-- LAMP -->
+    <section class="lamp off" id="lamp" aria-live="polite">
+      <div class="shade">
+        <div class="face">
+          <div class="eyes eyes-awake"></div>
+          <div class="eyes eyes-sleep"></div>
+          <div class="mouth mouth-smile"></div>
+          <div class="mouth mouth-sleep"></div>
+          <div class="mouth mouth-cry"></div>
+          <div class="tears">
+            <span class="tear tear-left"></span>
+            <span class="tear tear-right"></span>
+          </div>
+        </div>
+        <div class="light"></div>
+      </div>
+
+      <div class="stem"></div>
+      <div class="base"></div>
+
+      <!-- Pull cord -->
+      <div class="cord" id="cord" role="button" tabindex="0">
+        <div class="string"></div>
+        <div class="knob" id="knob"></div>
+      </div>
+    </section>
+<audio id="crySound" src="sounds/cry.mp3" preload="auto"></audio>
+<audio id="floodSound" src="sounds/flood.mp3" preload="auto"></audio>
+<audio id="talkSound" src="sounds/talk.mp3" preload="auto"></audio>
+
+    <!-- LOGIN -->
+    <section class="login" id="loginBox" aria-hidden="true">
+      <h2>Welcome Back</h2>
+
+      <label class="field">
+        <span>Username</span>
+        <input id="username" type="text" autocomplete="username" placeholder="Enter your username" />
+      </label>
+
+      <label class="field">
+        <span>Password</span>
+        <input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" />
+      </label>
+
+      <button id="loginBtn" class="btn">Login</button>
+      <p class="muted"><a href="#" class="link">Forgot password?</a></p>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
